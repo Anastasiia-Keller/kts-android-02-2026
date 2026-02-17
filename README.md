@@ -106,3 +106,4 @@ Order ──> applyDiscount(...)
 
 Для проверки задания используйте команду:
 ./gradlew verifyHomework
+HW1 completed
